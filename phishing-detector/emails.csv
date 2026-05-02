@@ -1,0 +1,9 @@
+text,label
+"Click here to win a free iPhone http://fake.com",phishing
+"Your bank account is locked, login now http://phish.com",phishing
+"Congratulations you won lottery claim now",phishing
+"Meeting scheduled for tomorrow",safe
+"Please find attached report",safe
+"Lunch at 2pm?",safe
+"Update your password immediately http://secure-login.com",phishing
+"Project deadline extended",safe
